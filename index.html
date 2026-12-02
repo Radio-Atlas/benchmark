@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An RF rendering benchmark using NIST millimeter-wave channel measurements. Watch the teaser and individual scene videos at 28.5, 60.5, and 83.5 GHz.">
+  <meta name="description" content="A large-scale, multi-band benchmark for radio-frequency rendering, with a teaser and individual scene videos.">
   <meta name="theme-color" content="#0c151c">
   <title>RF Rendering Benchmark | RadioAtlas</title>
   <link rel="stylesheet" href="style.css">
@@ -28,7 +28,6 @@
         <li><sup>2</sup> National Institute of Standards and Technology</li>
         <li><sup>3</sup> Prometheus Computing</li>
       </ul>
-      <p class="attribution">The benchmark uses millimeter-wave channel measurements collected by <a href="https://www.nist.gov/ctl/wirelessnet/switched-array-channel-sounders">NIST</a> at 28.5, 60.5, and 83.5&nbsp;GHz.</p>
     </header>
 
     <section class="teaser" id="teaser" aria-labelledby="teaser-title">
@@ -44,6 +43,11 @@
         <a href="radioatlas-demo.mp4">Watch the full demo (2:38)</a>
         <a href="radioatlas-demo.mp4" download>Download full MP4</a>
       </div>
+    </section>
+
+    <section class="abstract" id="abstract" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Radio-frequency (RF) rendering is a key tool for understanding and predicting wireless signal propagation. However, existing physics-based and learned methods are difficult to compare because prior evaluations use limited datasets, heterogeneous settings, and inconsistent metrics. We present a unified, large-scale, multi-band, multimodal real-world benchmark spanning 28.5&nbsp;GHz, 60.5&nbsp;GHz, and 83.5&nbsp;GHz, with RF measurements, raw red, green, and blue (RGB) images, light detection and ranging (LiDAR) scans, receiver (RX) poses, and refined three-dimensional (3D) models. We evaluate representative physics-based, neural-field, and Gaussian-based methods on spatial-spectrum and channel-property prediction, including received signal strength indicator (RSSI), with common metrics. Our results show strong sensitivity to scene, sampling density, spatial generalization, and frequency. Simple nearest-neighbor interpolation can outperform sophisticated models in some cases, while some geometry-aware methods predict local peaks closer to the dominant measured arrival direction; the benchmark can also support broader applications such as RF imaging, localization, RF-based simultaneous localization and mapping (SLAM), and sensing. <strong>All datasets and benchmarks will be released upon acceptance.</strong></p>
     </section>
 
     <section class="scenes" id="scene-videos" aria-labelledby="scenes-title">

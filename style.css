@@ -62,11 +62,16 @@ h1 {
 
 .affiliations li { white-space: normal; }
 
-.attribution {
-  margin-top: 1.2rem;
-  max-width: 68ch;
+.abstract {
+  margin-top: clamp(2.5rem, 6vw, 3.8rem);
+  scroll-margin-top: 1rem;
+}
+
+.abstract p {
+  max-width: 76ch;
+  margin-top: .8rem;
   color: var(--muted);
-  line-height: 1.55;
+  line-height: 1.7;
 }
 
 .teaser { margin-top: clamp(1.8rem, 4vw, 2.65rem); }
